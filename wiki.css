@@ -1,91 +1,82 @@
-/* DMZ Chronoverse player wiki. Night sky, the crack over the tower, pink on violet. */
-:root{color-scheme:dark;--bg:#0b0710;--panel:#171022;--panel2:#1f1530;--ink:#f1eaf7;--muted:#b3a6c4;--lime:#d9b8ff;--pink:#ff4f8f;--line:#33254a;font:17px/1.65 ui-sans-serif,"Segoe UI",sans-serif}
+/* DMZ Chronoverse player wiki. Looks like the server's own menus: square panels, bevelled edges, Minecraft's hard text shadow.
+   Colours come from the pixel banner: night blue, warm windows, gold. See DESIGN-BRIEF.md for what we never do. */
+:root{
+  color-scheme:dark;
+  --bg:#12111c; --panel:#1c1b2a; --panel2:#24223a; --hi:#34314f; --lo:#08070e;
+  --ink:#ece8f0; --muted:#aaa4b9; --gold:#f2c14e; --link:#ffb468; --line:#2e2b44;
+  --pixel:"Pixelify Sans","Segoe UI",sans-serif;
+  font:17px/1.6 system-ui,"Segoe UI",Roboto,sans-serif;
+}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);background-image:radial-gradient(1200px 500px at 85% -10%,#2a1245 0,transparent 70%)}
-a{color:var(--lime);text-underline-offset:.2em}a:hover{color:#fff;text-decoration:underline}
-a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
-.skip{position:absolute;left:-100vw}.skip:focus{left:1rem;z-index:5;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{color:#fff}
+a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.skip{position:absolute;left:-100vw}.skip:focus{left:1rem;z-index:5;background:var(--bg);padding:.4rem .7rem}
 
-.bar{position:sticky;top:0;z-index:4;border-bottom:1px solid var(--line);padding:.8rem max(5vw,1rem);display:flex;align-items:center;gap:1.4rem;background:#0e0916ee;backdrop-filter:blur(6px)}
-.bar a{display:inline-flex;align-items:center;gap:.7rem;color:var(--ink);text-decoration:none;font-size:1.15rem;font-weight:750;letter-spacing:.01em}
-.bar a:hover{color:#fff;text-decoration:none}
-.bar>span{border-left:1px solid var(--line);padding-left:1.4rem;color:var(--muted);font-size:.86rem}
-.mark{width:19px;height:19px;background:var(--pink);box-shadow:0 0 12px #ff4f8f99;clip-path:polygon(40% 0,100% 0,62% 42%,100% 42%,22% 100%,44% 56%,0 56%)}
+/* a Minecraft-style panel: light edge top-left, dark edge bottom-right */
+.panel,.table-wrap,.guides,aside details{background:var(--panel);border:2px solid var(--lo);box-shadow:inset 2px 2px 0 var(--hi),inset -2px -2px 0 #0f0e18}
 
-.layout{max-width:1380px;margin:auto;display:grid;grid-template-columns:225px minmax(0,1fr);gap:clamp(1.6rem,5vw,5rem);padding:2.1rem max(4vw,1rem) 5rem}
-aside>nav{position:sticky;top:4.6rem}
-aside nav{display:grid;gap:.12rem}
-aside nav a{display:block;text-decoration:none;color:var(--muted);padding:.38rem .8rem;border-left:3px solid transparent;font-size:.92rem;border-radius:0 .3rem .3rem 0}
-aside nav a:hover{color:var(--ink);background:var(--panel);text-decoration:none}
-aside nav a[aria-current]{border-color:var(--pink);background:var(--panel2);color:#fff}
+.bar{position:sticky;top:0;z-index:4;background:#0c0b14;border-bottom:2px solid var(--lo);box-shadow:0 2px 0 var(--line);padding:.7rem max(4vw,1rem);display:flex;align-items:baseline;gap:1rem}
+.bar a{font:600 1.3rem/1 var(--pixel);color:var(--gold);text-decoration:none;text-shadow:2px 2px 0 #3d2a06}
+.bar a:hover{color:#ffd77a}
+.bar>span{color:var(--muted);font-size:.85rem}
+
+.layout{max-width:1300px;margin:auto;display:grid;grid-template-columns:210px minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);padding:1.8rem max(4vw,1rem) 4rem}
+aside>nav{position:sticky;top:4.2rem}
+aside nav{display:grid}
+aside nav a{display:block;text-decoration:none;color:var(--muted);padding:.32rem .7rem;font-size:.93rem;border-left:4px solid transparent}
+aside nav a:hover{color:var(--ink);background:var(--panel)}
+aside nav a[aria-current]{color:#fff;background:var(--panel2);border-left-color:var(--gold)}
 aside details{display:none}
-main{min-width:0;max-width:920px;width:100%}
+main{min-width:0;max-width:880px;width:100%}
 
-h1,h2,h3{line-height:1.18;letter-spacing:-.03em;text-wrap:balance}
-h1{font-size:clamp(2.4rem,5vw,3.6rem);margin:.15em 0 .4em}
-main>h1:first-child{background:linear-gradient(90deg,#fff 0,#d9b8ff 55%,#ff7fb0 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-h2{margin:2.2rem 0 .7rem;border-top:1px solid var(--line);padding-top:1.2rem;font-size:1.6rem}
-h2::before{content:"";display:inline-block;width:.5rem;height:.5rem;background:var(--pink);margin-right:.6rem;vertical-align:middle;transform:rotate(45deg)}
-h3{font-size:1.14rem;margin:1.45rem 0 .45rem;color:var(--lime)}
-p,li{max-width:80ch}li+li{margin-top:.35rem}ul,ol{padding-left:1.4rem}
-li::marker{color:var(--pink)}
+h1,h2,h3{text-wrap:balance}
+h1,h2{font-family:var(--pixel);font-weight:600;letter-spacing:.01em;text-shadow:2px 2px 0 #000;line-height:1.15}
+h1{font-size:clamp(2rem,4.4vw,2.9rem);margin:.1em 0 .45em}
+h2{font-size:1.65rem;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:2px solid var(--line);color:var(--gold)}
+h3{font-size:1.1rem;margin:1.5rem 0 .4rem;color:#fff}
+p,li{max-width:72ch}
+ul,ol{padding-left:1.3rem}li+li{margin-top:.3rem}
+li::marker{color:var(--gold)}
 strong{color:#fff}
-code{background:#261a3a;border:1px solid #3a2a55;border-radius:.25em;padding:.06em .3em;overflow-wrap:anywhere;font-size:.9em;color:#ffd3e3}
+code{font:.88em/1.4 ui-monospace,Consolas,monospace;background:#0c0b14;border:1px solid var(--line);padding:.05em .35em;color:#ffd9a8;overflow-wrap:anywhere}
 
-.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:.5rem;margin:.9rem 0;background:var(--panel)}
-table{width:100%;border-collapse:collapse;font-size:.93rem}
-th,td{text-align:left;padding:.55rem .8rem;border-bottom:1px solid var(--line);vertical-align:top}
-th{background:#24163a;color:var(--lime);font-weight:650;white-space:nowrap}
-tr:last-child td{border:0}
-tbody tr:nth-child(even){background:#130c1d}
-tbody tr:hover{background:#221535}
+.table-wrap{overflow-x:auto;margin:1rem 0}
+table{width:100%;border-collapse:collapse;font-size:.94rem}
+th,td{text-align:left;padding:.5rem .75rem;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--panel2);color:var(--gold);font-weight:650;white-space:nowrap;border-bottom:2px solid var(--lo)}
+tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:#191826}
 
-/* the start page banner: stars, the tower, the crack in the sky */
-.hero{position:relative;isolation:isolate;overflow:hidden;min-height:15rem;padding:2.2rem 1.8rem 4.2rem;border:1px solid #3d2a5c;border-radius:.6rem;
-  background:
-    radial-gradient(1px 1px at 12% 22%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 27% 64%,#e9d8ff 50%,transparent 51%),
-    radial-gradient(1.5px 1.5px at 41% 15%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 55% 48%,#e9d8ff 50%,transparent 51%),
-    radial-gradient(1px 1px at 8% 78%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 33% 38%,#ffd3e3 50%,transparent 51%),
-    radial-gradient(1px 1px at 48% 80%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 20% 45%,#e9d8ff 50%,transparent 51%),
-    radial-gradient(60% 90% at 78% 30%,#5a1f7a 0,#2a1245 45%,transparent 75%),
-    linear-gradient(180deg,#07040c 0,#150b26 60%,#231038 100%)}
-.hero h1{position:relative;z-index:3;margin:0;color:#fff;text-shadow:0 2px 18px #000}
-.hero::after{content:"Keep growing. I'm watching.  \2014  ???";position:relative;z-index:3;display:block;margin-top:.5rem;font:italic 1.15rem/1.4 Georgia,"Times New Roman",serif;color:#d9b8ff}
-.hero::before{content:"";position:absolute;z-index:1;right:4%;top:14%;width:46%;height:42%;
-  background:linear-gradient(180deg,#ff4f8f 0,#fff 45%,#ff4f8f 100%);filter:drop-shadow(0 0 10px #ff4f8f) drop-shadow(0 0 26px #b0308f);
-  clip-path:polygon(0 52%,9% 40%,15% 55%,24% 30%,31% 48%,40% 22%,47% 44%,56% 12%,62% 40%,72% 20%,79% 46%,88% 28%,100% 50%,90% 44%,81% 62%,73% 38%,64% 58%,57% 32%,49% 62%,41% 40%,33% 66%,25% 48%,16% 72%,10% 56%)}
-.land{position:absolute;inset:0;pointer-events:none;z-index:2}
-.far{background:#120a1e;clip-path:polygon(0 100%,0 78%,14% 74%,30% 80%,46% 72%,58% 77%,66% 76%,66% 52%,68.5% 44%,71% 52%,71% 76%,84% 70%,100% 78%,100% 100%)}
-.near{background:#07040c;clip-path:polygon(0 100%,0 90%,22% 86%,45% 92%,70% 87%,100% 92%,100% 100%)}
+/* banners: the pixel art, square, with the title in a dark plate like an in-game sign */
+.art,.strip{position:relative;margin:0 0 1.6rem;border:2px solid var(--lo);box-shadow:0 0 0 2px var(--line);image-rendering:pixelated}
+.art img{display:block;width:100%;height:auto;image-rendering:pixelated}
+.art h1,.strip h1{position:absolute;left:1rem;bottom:1rem;margin:0;padding:.35rem .8rem .45rem;background:#0c0b14e8;border:2px solid var(--lo);box-shadow:inset 2px 2px 0 var(--hi);color:#fff}
+.art h1{font-size:clamp(1.2rem,2.6vw,1.8rem)}
+.strip{min-height:140px;background:#191826 url(rooftop.jpg) center 45%/cover}
+.strip h1{font-size:clamp(1.6rem,3.6vw,2.4rem)}
 
-.index ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem}
-.index ol li{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:.45rem;padding:.9rem;font-size:.94rem;transition:border-color .15s,transform .15s}
-.index ol li:hover{border-color:var(--pink);transform:translateY(-2px)}
-.index ol a{font-weight:700;color:#fff;text-decoration:none}
-.index ol a:hover{color:var(--pink)}
+/* start page: the guides as a plain list, name and what it covers */
+.guides{list-style:none;margin:1rem 0;padding:.4rem 0;display:grid;grid-template-columns:1fr 1fr}
+.guides li{margin:0;max-width:none;padding:.55rem 1rem;border-bottom:1px solid var(--line)}
+.guides li:nth-last-child(-n+2){border-bottom:0}
+.guides a{font-weight:650;text-decoration:none;color:var(--link)}
+.guides a:hover{text-decoration:underline;color:#fff}
+.guides span{display:block;color:var(--muted);font-size:.9rem;line-height:1.45}
 
-@media(max-width:800px){.layout{display:block;padding-top:1rem}aside>nav{display:none}aside details{display:block;border:1px solid var(--line);border-radius:.45rem;background:var(--panel);padding:.6rem .8rem;margin-bottom:1.2rem}summary{cursor:pointer;color:var(--lime);font-weight:650}details nav{margin-top:.5rem}.index ol{grid-template-columns:1fr}.bar{gap:.7rem}.bar>span{padding-left:.7rem}.hero{min-height:17rem}.hero::before{top:auto;bottom:30%;right:3%;width:64%;height:24%;opacity:.9}.far{clip-path:polygon(0 100%,0 84%,14% 80%,30% 86%,46% 80%,58% 84%,66% 83%,66% 70%,68.5% 64%,71% 70%,71% 83%,84% 79%,100% 85%,100% 100%)}}
-@media(max-width:480px){.hero{padding:1.4rem 1rem 3.6rem}td,th{padding:.4rem .6rem}th{white-space:normal}}
-@media(prefers-reduced-motion:reduce){.index ol li{transition:none}}
+.site-footer{max-width:1300px;margin:0 auto;padding:1.3rem max(4vw,1rem) 2.2rem;border-top:2px solid var(--line);color:var(--muted);font-size:.86rem;display:flex;flex-wrap:wrap;gap:.4rem 1.3rem}
+.site-footer a{color:var(--muted)}.site-footer a:hover{color:var(--ink)}
 
-.site-footer{max-width:1380px;margin:0 auto;padding:1.4rem max(4vw,1rem) 2.4rem;border-top:1px solid var(--line);color:var(--muted);font-size:.86rem;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:center}
-.site-footer a{color:var(--muted)}
-.site-footer a:hover{color:var(--ink)}
-
-/* 8 Dec: banner art, guide cards, gold and teal from the banner */
-:root{--gold:#ffcf5a;--teal:#46e2c8}
-.art{position:relative;margin:0 0 1.6rem;border:1px solid var(--line);border-radius:.9rem;overflow:hidden;box-shadow:0 18px 50px #000a,0 0 0 1px #ffffff0d inset}
-.art img{display:block;width:100%;height:auto}
-.art h1{position:absolute;left:1.3rem;bottom:.9rem;margin:0;font-size:clamp(1.2rem,2.6vw,1.9rem);letter-spacing:.02em;color:#fff;background:#0b0710cc;padding:.25rem .8rem;border-radius:.4rem;border-left:4px solid var(--gold)}
-.strip{position:relative;margin:0 0 1.4rem;border:1px solid var(--line);border-radius:.8rem;overflow:hidden;min-height:150px;display:flex;align-items:flex-end;background:#130c1d url(rooftop.jpg) center 45%/cover}
-.strip::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b071000 20%,#0b0710e6 100%)}
-.strip h1{position:relative;margin:0;padding:1rem 1.3rem;font-size:clamp(1.9rem,4vw,2.8rem);color:#fff;text-shadow:0 2px 14px #000}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:.8rem;margin:1rem 0}
-.card{display:flex;flex-direction:column;gap:.3rem;padding:.9rem 1rem;border:1px solid var(--line);border-top:3px solid var(--pink);border-radius:.6rem;background:linear-gradient(180deg,var(--panel2),var(--panel));text-decoration:none;color:var(--muted);transition:transform .15s,border-color .15s,box-shadow .15s}
-.card:nth-child(3n+2){border-top-color:var(--gold)}.card:nth-child(3n){border-top-color:var(--teal)}
-.card strong{font-size:1.05rem;color:#fff}.card span{font-size:.9rem;line-height:1.45}
-.card:hover{transform:translateY(-3px);border-color:#5a4380;box-shadow:0 10px 26px #0009;text-decoration:none;color:var(--ink)}
-h2::before{background:var(--gold)}
-th{color:var(--gold)}
-aside nav a[aria-current]{border-color:var(--gold)}
-@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+@media(max-width:800px){
+  .layout{display:block;padding-top:1rem}
+  aside>nav{display:none}
+  aside details{display:block;padding:.55rem .8rem;margin-bottom:1.2rem}
+  summary{cursor:pointer;color:var(--gold);font-weight:650}
+  details nav{margin-top:.5rem}
+  .guides{grid-template-columns:1fr}
+  .guides li:nth-last-child(2){border-bottom:1px solid var(--line)}
+  .art h1,.strip h1{left:.6rem;bottom:.6rem}
+}
+@media(max-width:480px){td,th{padding:.4rem .55rem}th{white-space:normal}h2{font-size:1.4rem}}
+h2,h3{scroll-margin-top:4.5rem}
