@@ -8,6 +8,10 @@ This repository contains the player guides and static website for DMZ Chronovers
 
 Download the repository ZIP from **Code > Download ZIP**, extract it and open `index.html` in a browser. Keep the files together so the links, images and shared stylesheet load correctly. No build step is required.
 
+## Check for broken links
+
+Run `python tools/check_links.py` from the repository root with Python 3.10 or later. The [checker](tools/check_links.py) reports missing files and section links by page and line number. It works offline and needs no extra packages. See [testing instructions](CONTRIBUTING.md#check-links-before-publishing).
+
 ## Help improve the wiki
 
 [Contribution guide](CONTRIBUTING.md) · [Wiki roadmap](ROADMAP.md)

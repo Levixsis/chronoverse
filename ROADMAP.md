@@ -6,7 +6,10 @@ These are proposed improvements to the player wiki. To work on one, [check exist
 
 - [ ] **Clarify training point bonuses.** Compare the [TP guide](tp.html), [story rewards](story-rewards.html) and [FAQ](faq.html). Add a worked example showing which bonuses affect two different reward types, using values verified in game.
 - [ ] **Check the first session on a phone.** Follow [Getting started](getting-started.html) through to [Commands](commands.html) at 360 px wide. Fix any clipped commands and verify that the navigation stays usable with a keyboard.
-- [ ] **Catch broken links before publishing.** Add a check for missing local files and section IDs. Test it with a deliberately broken link in a temporary copy and confirm that it reports the source page and target.
+
+## Completed
+
+- [x] **Check local links and sections.** The [link checker](tools/check_links.py) reports the source page, line and target. Its [test](tools/test_check_links.py) covers a missing image and a stale section link.
 
 ## Later
 

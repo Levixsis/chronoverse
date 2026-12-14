@@ -21,3 +21,16 @@ Keep player names, chat logs, credentials and private server details out of publ
 For example, when correcting a training point bonus, say whether you tested a story reward or a combat reward. Check the [TP guide](tp.html), [story rewards](story-rewards.html) and [FAQ](faq.html) for related wording.
 
 Only contribute material you have permission to share. See the [license scope](LICENSE) before reusing code or content.
+
+## Check links before publishing
+
+From the repository root, run the following with Python 3.10 or later. No packages or network access are needed.
+
+```sh
+python tools/check_links.py
+python -B tools/test_check_links.py
+```
+
+The first command scans local HTML `href` and `src` references and checks section IDs. It skips external sites, CSS and Markdown. A nonzero exit means the check failed. For example, `faq.html:42 -> tp.html#old (missing section)` means you should check the link on line 42 against the IDs in `tp.html`.
+
+The second command tests the checker in a temporary folder. It deliberately creates a missing image and a stale link without editing the wiki.
