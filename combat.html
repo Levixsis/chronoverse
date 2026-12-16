@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Damage and defence - DMZ Chronoverse wiki</title>
+<meta name="description" content="How much of a hit lands, why some hits do almost nothing, and where to see your own numbers.">
+<meta property="og:title" content="Damage and defence - DMZ Chronoverse wiki"><meta property="og:description" content="How much of a hit lands, why some hits do almost nothing, and where to see your own numbers."><meta property="og:image" content="https://levixsis.github.io/chronoverse/hero.jpg"><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600&display=swap"><link rel="icon" href="icon.png"><link rel="stylesheet" href="wiki.css"></head>
+<body><a class="skip" href="#content">Skip to content</a><header class="bar"><a href="index.html">DMZ Chronoverse</a><span>Player wiki</span><div class="find" role="search"><input id="q" type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off" spellcheck="false"><div id="hits" hidden></div></div></header>
+<div class="layout has-toc"><aside><nav aria-label="Wiki guides"><a href="index.html">Wiki home</a>
+<h2>Start here</h2>
+<a href="getting-started.html">Getting started</a>
+<a href="faq.html">FAQ</a>
+<a href="commands.html">Player commands</a>
+<h2>Your character</h2>
+<a href="races.html">Races</a>
+<a href="classes.html">Classes</a>
+<a href="combat.html" aria-current="page">Damage and defence</a>
+<a href="gear.html">Gear and parts</a>
+<a href="tp.html">How TP works</a>
+<a href="story-rewards.html">Story rewards</a>
+<a href="difficulty-and-prestige.html">Difficulty and prestige</a>
+<h2>Things to do</h2>
+<a href="flashpoints.html">Flashpoints</a>
+<a href="rematches-and-the-pit.html">Rematches and the Pit</a>
+<a href="planets.html">Space and planets</a>
+<a href="season.html">Season</a>
+<a href="professions.html">Professions</a>
+<h2>Clans and Zeni</h2>
+<a href="clans.html">Clans</a>
+<a href="economy.html">Economy</a>
+<a href="voting.html">Voting</a>
+<a href="supporters.html">Supporter tiers</a>
+<h2>Updates</h2>
+<a href="changelog.html">Changelog</a></nav><details><summary>Browse guides</summary><nav aria-label="Mobile wiki guides"><a href="index.html">Wiki home</a>
+<h2>Start here</h2>
+<a href="getting-started.html">Getting started</a>
+<a href="faq.html">FAQ</a>
+<a href="commands.html">Player commands</a>
+<h2>Your character</h2>
+<a href="races.html">Races</a>
+<a href="classes.html">Classes</a>
+<a href="combat.html" aria-current="page">Damage and defence</a>
+<a href="gear.html">Gear and parts</a>
+<a href="tp.html">How TP works</a>
+<a href="story-rewards.html">Story rewards</a>
+<a href="difficulty-and-prestige.html">Difficulty and prestige</a>
+<h2>Things to do</h2>
+<a href="flashpoints.html">Flashpoints</a>
+<a href="rematches-and-the-pit.html">Rematches and the Pit</a>
+<a href="planets.html">Space and planets</a>
+<a href="season.html">Season</a>
+<a href="professions.html">Professions</a>
+<h2>Clans and Zeni</h2>
+<a href="clans.html">Clans</a>
+<a href="economy.html">Economy</a>
+<a href="voting.html">Voting</a>
+<a href="supporters.html">Supporter tiers</a>
+<h2>Updates</h2>
+<a href="changelog.html">Changelog</a></nav></details></aside>
+<main id="content" class="combat"><header class="strip"><h1>Damage and defence</h1></header>
+<p>How much of a hit lands, why some hits do almost nothing, and where to see your own numbers.</p>
+<h2 id="see-your-own-numbers">See your own numbers<a class="anchor" href="#see-your-own-numbers" aria-label="Link to this section">#</a></h2>
+<p>Type <code>/combat</code>, or use the button in the character window. It shows what your stats really come to after race, class, form and release, and your last 20 hits with other players in both directions, with what defence and block took off each one. Only you can see yours, and the hits are forgotten when you log out.</p>
+<h2 id="what-goes-into-a-hit">What goes into a hit<a class="anchor" href="#what-goes-into-a-hit" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>Your stat, times what your <a href="races.html#what-a-stat-point-gives-each-race">race</a> and <a href="classes.html">class</a> give per point, times your form.</li>
+<li>The other side's defence takes its part off.</li>
+<li>If they are transformed, their form takes some off what gets past the defence.</li>
+<li>A block shrinks the hit and a parry stops it.</li>
+<li>The limits below decide the least and the most that can land.</li>
+</ul>
+<h2 id="story-and-wanted-bosses">Story and wanted bosses<a class="anchor" href="#story-and-wanted-bosses" aria-label="Link to this section">#</a></h2>
+<p>When a boss hits you:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Limit per second</td>
+<td>All story enemies together can take at most 20% of your health a second on Easy, 25% on Normal, 30% on Hard, 50% on Nightmare and 60% on You Must Die</td>
+</tr>
+<tr>
+<td>High defence lowers that limit</td>
+<td>By 30% when your defence equals the hit, and up to 60% with far more</td>
+</tr>
+<tr>
+<td>More defence keeps helping</td>
+<td>Past 0.8 times the size of the hit, every doubling of your defence takes off another 25%</td>
+</tr>
+<tr>
+<td>20 times the hit</td>
+<td>Easy and Normal: 0 damage. Hard and up: 2 to 3% of the hit</td>
+</tr>
+</tbody>
+</table></div>
+<p class="example"><strong>Worked example.</strong> A Hard boss hits you and your defence is about the size of the hit. The limit of 30% a second drops by 30%, so it can take at most <strong>21%</strong> of your health each second.</p>
+<p>When you hit a story boss on Hard and up, it takes at least 8 of your hits (3 in the Classic saga, 4 in Saiyan, 6 in Frieza). A much stronger hit still shortens the fight, and it stuns the boss for a moment.</p>
+<p class="why"><strong>Why:</strong> past about the size of the hit, more defence used to do nothing until you had 20 times the hit, and then you took 0. A small change could take you from no damage to dying in 3 hits. Low defence builds take the same as before.</p>
+<p>Flashpoints have their own limits. See <a href="flashpoints.html#the-numbers">Flashpoints</a>.</p>
+<h2 id="other-players">Other players<a class="anchor" href="#other-players" aria-label="Link to this section">#</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Least a hit does</td>
+<td>8% of its damage</td>
+</tr>
+<tr>
+<td>...but that minimum never takes more than</td>
+<td>3% of your max health</td>
+</tr>
+<tr>
+<td>Blocked hits</td>
+<td>Shrunk, as always</td>
+</tr>
+<tr>
+<td>Parried hits</td>
+<td>0</td>
+</tr>
+<tr>
+<td>When their resistance is above your best attack stat</td>
+<td>Your hits do up to 40% more</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ranked duels have extra rules. One hit takes at most 35% of your health, defence counts 25% less, and a fight with no winner after 6 minutes is a draw.</p>
+<p class="why"><strong>Why:</strong> about 30% of hits between players did exactly 0 because of stacked defence. Tanks still block more than 90% of every hit.</p>
+<h2 id="what-your-form-does">What your form does<a class="anchor" href="#what-your-form-does" aria-label="Link to this section">#</a></h2>
+<p>A form takes damage off every hit that gets past your defence, from mobs and from players. Stronger forms take off more, more mastery takes off more, and it fades as your ki runs out. As a guide, Super Saiyan 4 with full ki and no mastery takes off about 37%.</p>
+<p>This was broken from about 13 to 16 December, so transformed players took too much in those days.</p>
+<h2 id="stamina">Stamina<a class="anchor" href="#stamina" aria-label="Link to this section">#</a></h2>
+<p>Melee costs stamina, and each class gets it back at its own speed. From empty to full at endgame:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Class</th>
+<th style="text-align: right;">Seconds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Duelist</td>
+<td style="text-align: right;">about 92</td>
+</tr>
+<tr>
+<td>Paladin</td>
+<td style="text-align: right;">about 104</td>
+</tr>
+<tr>
+<td>Unversed</td>
+<td style="text-align: right;">about 127</td>
+</tr>
+</tbody>
+</table></div>
+<p>These are for a Human. Other races differ a little. Parts with Stamina and some meals speed it up.</p>
+<h2 id="good-to-know">Good to know<a class="anchor" href="#good-to-know" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>Evasive moves such as Afterimage and Dimension Warp work with a sword, staff or axe in your hand.</li>
+<li>If a fight feels unfair, check <code>/combat</code> right after it. It tells you whether defence, block or a limit ate your hits.</li>
+<li><a href="gear.html">Gear parts</a> can add damage, ignore defence or take some damage off you.</li>
+</ul>
+<nav class="pager" aria-label="Previous and next guide"><a rel="prev" href="classes.html"><span>Before this</span>Classes</a><a rel="next" href="gear.html"><span>Next</span>Gear and parts</a></nav><p class="checked">Numbers checked against the server on 16 December 2026, update 4.3.</p></main><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#see-your-own-numbers">See your own numbers</a></li><li><a href="#what-goes-into-a-hit">What goes into a hit</a></li><li><a href="#story-and-wanted-bosses">Story and wanted bosses</a></li><li><a href="#other-players">Other players</a></li><li><a href="#what-your-form-does">What your form does</a></li><li><a href="#stamina">Stamina</a></li><li><a href="#good-to-know">Good to know</a></li></ol></details></nav></div>
+<footer class="site-footer"><a href="https://discord.gg/ERqCTssmCy">Discord</a><a href="https://www.curseforge.com/minecraft/modpacks/dmz-chronoverse">Modpack</a><a href="https://www.patreon.com/c/Levixsis">Support the server</a></footer><script src="search-data.js" defer></script><script src="wiki.js" defer></script></body></html>
