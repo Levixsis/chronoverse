@@ -122,7 +122,12 @@
 </tr>
 </tbody>
 </table></div>
-<p>The six stats are STR, SKP, RES, VIT, PWR, and ENE. RES affects both defence and stamina. For passive bonuses that add to base stats, use <code>(base stat + bonus) × form multiplier</code>. Ki Boosting Body works on your stats before the form too, so you keep the whole bonus in every form. The multipliers are on <a href="forms.html">Forms</a>.</p>
+<p>The six stats are STR, SKP, RES, VIT, PWR, and ENE. RES affects both defence and stamina. Not every passive grows with your form:</p>
+<ul>
+<li><strong>Multiplied by the form:</strong> Zenkai, Majin Absorption and Namekian Assimilation. Use <code>(trained stat + bonus) × form</code>.</li>
+<li><strong>Added after the form:</strong> the Human and Android ki boost and the Frost Demon low-health boost, and the Bio-Android versions of those two. Use <code>trained stat × form + bonus</code>. They matter a lot in base and only a little in a strong form.</li>
+</ul>
+<p>The multipliers are on <a href="forms.html">Forms</a>.</p>
 <h2 id="saiyan">Saiyan<a class="anchor" href="#saiyan" aria-label="Link to this section">#</a></h2>
 <p>Zenkai adds a share of your trained stats each time you survive a hit at low health and heal to full.</p>
 <h3 id="how-it-works">How it works<a class="anchor" href="#how-it-works" aria-label="Link to this section">#</a></h3>
@@ -160,6 +165,7 @@
 </tbody>
 </table></div>
 <p class="example"><strong>Worked example.</strong> You have 20,000 trained stats and 10 Zenkais. They give 10 × 3.5% = 35%, so <strong>+7,000 stats</strong>. Train up to 30,000 and the same 10 Zenkais are worth +10,500.</p>
+<p><strong>In a form.</strong> Zenkai stats are multiplied like the ones you trained. With 4,000 STR, 2,000 from Zenkai and a ×6 form you fight with (4,000 + 2,000) × 6 = <strong>36,000</strong>.</p>
 <h3 id="good-to-know">Good to know<a class="anchor" href="#good-to-know" aria-label="Link to this section">#</a></h3>
 <p>Hits during the cooldown store nothing. Shadow Dummies give no Zenkai.</p>
 <p class="why"><strong>Why:</strong> a Zenkai used to add a fixed number sized on your stats at that moment, so one saved for late was worth many times an early one. Now it doesn't matter when you got it. The cap came down from 75% because Saiyans were ahead of every other race at the top, and most of that lead came from Zenkai stacking.</p>
@@ -298,7 +304,7 @@
 </tr>
 </tbody>
 </table></div>
-<p class="example"><strong>Worked example.</strong> At 10% health, you’re missing 90% of your health. The boost is <code>90 × 0.75% = 67.5%</code>. With 200 base PWR, that brings you to <strong>335 PWR</strong> before a form multiplier.</p>
+<p class="example"><strong>Worked example.</strong> At 10% health, you’re missing 90% of your health. The boost is <code>90 × 0.75% = 67.5%</code>. With 200 base PWR, that brings you to <strong>335 PWR</strong> in base. The form doesn't multiply the bonus: in a ×10 form it is 200 × 10 + 135 = 2,135.</p>
 <h3 id="good-to-know-3">Good to know<a class="anchor" href="#good-to-know-3" aria-label="Link to this section">#</a></h3>
 <p>The boost gets closer to +75% as your health drops toward 0%. Attacks cost half as much stamina even at full health.</p>
 <h3 id="energy-reserve">Energy reserve<a class="anchor" href="#energy-reserve" aria-label="Link to this section">#</a></h3>
@@ -331,7 +337,7 @@
 </table></div>
 <p class="why"><strong>Why:</strong> Frost Demons were weak in full power without the reserve and way too strong with it at low health. Since 4.3 the reserve gives 25% instead of 40%, and it charges in full power too.</p>
 <h2 id="human">Human<a class="anchor" href="#human" aria-label="Link to this section">#</a></h2>
-<p>Ki Boosting Body multiplies four stats based on your ki level and makes ki regenerate faster.</p>
+<p>Ki Boosting Body raises four stats based on your ki level and makes ki regenerate faster.</p>
 <h3 id="how-it-works-4">How it works<a class="anchor" href="#how-it-works-4" aria-label="Link to this section">#</a></h3>
 <ul>
 <li>At 10% ki or less, the stat boost is zero.</li>
@@ -363,6 +369,7 @@
 </table></div>
 <p class="example"><strong>Worked example.</strong> At 30% ki, you’re halfway between 10% and 50% ki. You get half the normal maximum boost, or +25%. With 200 STR before the boost, you get <strong>250 STR</strong>.</p>
 <h3 id="good-to-know-4">Good to know<a class="anchor" href="#good-to-know-4" aria-label="Link to this section">#</a></h3>
+<p>The form doesn't multiply this bonus, it is added after. With 1,000 STR at full boost in Max Power (×13) you get 1,000 × 13 + 500 = 13,500, so about 4% more there and the full 50% in base.</p>
 <p>Update 4.1 raised the maximum stat boost from +30% to +50% and lowered the ki level needed for the full boost to 50%.</p>
 <p class="why"><strong>Why:</strong> the full ki bonus only worked above 90% ki, so in a real fight you basically never had it. Every other race gets something that lasts.</p>
 <h2 id="androids">Androids<a class="anchor" href="#androids" aria-label="Link to this section">#</a></h2>
@@ -410,7 +417,7 @@
 </tr>
 </tbody>
 </table></div>
-<p><strong>So do androids do less damage?</strong> Yes, a little. With the same stats and an equally strong form it is 1.40 against 1.50, so about <strong>7% less</strong>. The forms change that a bit:</p>
+<p><strong>So do androids do less damage?</strong> In base form yes, about 7% less (1.40 against 1.50). Once you transform the passive hardly matters, because it is added after the form and not multiplied by it. Then it comes down to the forms:</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
 <thead>
 <tr>
@@ -424,24 +431,24 @@
 <tr>
 <td>Super Android ×7.8</td>
 <td>Overdrive ×7.8</td>
-<td style="text-align: right;">7% less</td>
+<td style="text-align: right;">1% less</td>
 <td style="text-align: right;">none vs 49</td>
 </tr>
 <tr>
 <td>Fused Android ×11.99</td>
 <td>Max Power ×13</td>
-<td style="text-align: right;">14% less</td>
+<td style="text-align: right;">8% less</td>
 <td style="text-align: right;">20 vs 44</td>
 </tr>
 <tr>
 <td>Super Fused Android ×17.4</td>
 <td>Solaris ×17.93</td>
-<td style="text-align: right;">9% less</td>
+<td style="text-align: right;">3% less</td>
 <td style="text-align: right;">28 vs 38</td>
 </tr>
 </tbody>
 </table></div>
-<p>What you get for it is ki. Your forms burn less and you get it back faster, so you stay above half ki for longer. A Human who drops to 30% ki is down to +25%, and then an android with ki left hits harder.</p>
+<p>These are with the same trained stats and both above half ki. What you get for it is ki: your forms burn less and you get it back faster.</p>
 <p>The text in the game says the android boost is &quot;halved&quot;. That is the old number, it has been +40% since 4.2.</p>
 <h3 id="why-an-androids-power-looks-wrong">Why an android's power looks wrong<a class="anchor" href="#why-an-androids-power-looks-wrong" aria-label="Link to this section">#</a></h3>
 <p>The game hides an android's battle power from everyone, like the scouters in the show that can't read 17 and 18. The upgrade also puts you straight into the first android form (×1.95), so your stats really do go up at that moment. Type <code>/combat</code> for your real numbers.</p>
@@ -532,7 +539,7 @@
 </tr>
 </tbody>
 </table></div>
-<p class="example"><strong>Worked example.</strong> With 200 base PWR at 50% health, the low-health boost is <code>50 × 0.3% = 15%</code>. That brings you to <strong>230 PWR</strong> before a form multiplier or ki boost.</p>
+<p class="example"><strong>Worked example.</strong> With 200 base PWR at 50% health, the low-health boost is <code>50 × 0.3% = 15%</code>. That brings you to <strong>230 PWR</strong> in base. Like the ki boost, it is added after the form and not multiplied by it.</p>
 <h3 id="good-to-know-6">Good to know<a class="anchor" href="#good-to-know-6" aria-label="Link to this section">#</a></h3>
 <p>Chat tells you when regeneration starts, what it healed, or that a hit broke it. Zenkai gives no release bonus to Bio-Androids. Bio-Androids can't be upgraded by Dr. Gero, so nothing under <a href="#androids">Androids</a> applies to them.</p>
 <h2 id="what-a-stat-point-gives-each-race">What a stat point gives each race<a class="anchor" href="#what-a-stat-point-gives-each-race" aria-label="Link to this section">#</a></h2>
