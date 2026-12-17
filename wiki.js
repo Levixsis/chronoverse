@@ -3,6 +3,8 @@
   const q = document.getElementById('q'), box = document.getElementById('hits');
   if (!q || !window.WIKI) return;
   const rows = WIKI.map(r => ({ ...r, top: (r.t + ' ' + r.h).toLowerCase(), low: r.x.toLowerCase() }));
+  const SKIP = new Set('a an the is are am was do does did can could i im my me you your we it its to of in on for and or with than how what why where when which who there this that if be because their they get have has best good much many'.split(' '));
+  const ALIAS = { dmg: 'damage', bp: 'power', def: 'defence', defense: 'defence', multi: 'form', multiplier: 'form', lag: 'lagging', laggy: 'lagging' };
   let at = -1;
 
   const plain = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -18,17 +20,24 @@
   };
 
   function find(text) {
-    const words = text.toLowerCase().split(/\s+/).filter(Boolean);
+    const all = text.toLowerCase().replace(/[?!.,"]/g, ' ').split(/\s+/).filter(Boolean);
+    // people type whole questions: drop the filler, and let "humans" find "human"
+    const kept = all.filter(w => !SKIP.has(w)).map(w => ALIAS[w] || w).map(w => w.length > 4 && /[^s]s$/.test(w) ? w.slice(0, -1) : w);
+    const words = kept.length ? kept : all;
     if (!words.length) return [];
+    const need = words.length > 3 ? words.length - 1 : words.length;    // one odd word in a long question may miss
     return rows.map(r => {
-      let score = 0;
+      let score = 0, got = 0;
       for (const w of words) {
         const head = begins(r.top, w), body = begins(r.low, w);
-        if (head < 0 && body < 0) return null;
+        if (head < 0 && body < 0) continue;
+        got++;
         score += head >= 0 ? 10 + (r.h.toLowerCase().startsWith(w) || r.t.toLowerCase().startsWith(w) ? 6 : 0) : 0;
         if (body >= 0) score += 2;
       }
-      if (r.p === 'changelog') score -= 7;    // the guide about a thing beats the post that announced it
+      if (got < need) return null;
+      score += got * 4;
+      if (r.p === 'changelog') score -= 14;    // the guide about a thing beats the post that announced it
       if (!r.h) score += 2;
       return { r, score, words };
     }).filter(Boolean).sort((a, b) => b.score - a.score).slice(0, 8);

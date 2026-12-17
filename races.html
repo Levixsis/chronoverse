@@ -12,6 +12,7 @@
 <a href="commands.html">Player commands</a>
 <h2>Your character</h2>
 <a href="races.html" aria-current="page">Races</a>
+<a href="forms.html">Forms</a>
 <a href="classes.html">Classes</a>
 <a href="combat.html">Damage and defence</a>
 <a href="gear.html">Gear and parts</a>
@@ -37,6 +38,7 @@
 <a href="commands.html">Player commands</a>
 <h2>Your character</h2>
 <a href="races.html" aria-current="page">Races</a>
+<a href="forms.html">Forms</a>
 <a href="classes.html">Classes</a>
 <a href="combat.html">Damage and defence</a>
 <a href="gear.html">Gear and parts</a>
@@ -101,7 +103,7 @@
 <td>Human</td>
 <td>Ki Boosting Body</td>
 <td>STR, SKP, PWR, defence, and ki regeneration</td>
-<td>+50% stats and +25% ki regeneration. Android upgrades change these to +25% and +50%.</td>
+<td>+50% stats and +25% ki regeneration. For <a href="#androids">androids</a> it is +40% and +50%.</td>
 <td>Keep ki above 10% for the stat boost. It reaches full strength at 50% ki.</td>
 </tr>
 <tr>
@@ -120,7 +122,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>The six stats are STR, SKP, RES, VIT, PWR, and ENE. RES affects both defence and stamina. For passive bonuses that add to base stats, use <code>(base stat + bonus) × form multiplier</code>. Ki Boosting Body multiplies the stats it affects.</p>
+<p>The six stats are STR, SKP, RES, VIT, PWR, and ENE. RES affects both defence and stamina. For passive bonuses that add to base stats, use <code>(base stat + bonus) × form multiplier</code>. Ki Boosting Body works on your stats before the form too, so you keep the whole bonus in every form. The multipliers are on <a href="forms.html">Forms</a>.</p>
 <h2 id="saiyan">Saiyan<a class="anchor" href="#saiyan" aria-label="Link to this section">#</a></h2>
 <p>Zenkai adds a share of your trained stats each time you survive a hit at low health and heal to full.</p>
 <h3 id="how-it-works">How it works<a class="anchor" href="#how-it-works" aria-label="Link to this section">#</a></h3>
@@ -351,18 +353,100 @@
 </tr>
 <tr>
 <td>Maximum stat boost</td>
-<td>+50%, or +25% with android upgrades</td>
+<td>+50%, or +40% for androids</td>
 </tr>
 <tr>
 <td>Ki regeneration</td>
-<td>+25%, or +50% with android upgrades</td>
+<td>+25%, or +50% for androids</td>
 </tr>
 </tbody>
 </table></div>
 <p class="example"><strong>Worked example.</strong> At 30% ki, you’re halfway between 10% and 50% ki. You get half the normal maximum boost, or +25%. With 200 STR before the boost, you get <strong>250 STR</strong>.</p>
 <h3 id="good-to-know-4">Good to know<a class="anchor" href="#good-to-know-4" aria-label="Link to this section">#</a></h3>
-<p>Android upgrades halve the stat boost and double the ki regeneration bonus. Update 4.1 raised the maximum stat boost from +30% to +50% and lowered the ki level needed for the full boost to 50%.</p>
+<p>Update 4.1 raised the maximum stat boost from +30% to +50% and lowered the ki level needed for the full boost to 50%.</p>
 <p class="why"><strong>Why:</strong> the full ki bonus only worked above 90% ki, so in a real fight you basically never had it. Every other race gets something that lasts.</p>
+<h2 id="androids">Androids<a class="anchor" href="#androids" aria-label="Link to this section">#</a></h2>
+<p>An android is a Human that Dr. Gero has upgraded. It keeps the Human passive with other numbers and gets its own forms.</p>
+<h3 id="becoming-one">Becoming one<a class="anchor" href="#becoming-one" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>Talk to Dr. Gero in his lab, in Earth's rocky land. Only Humans can do it.</li>
+<li>It is permanent. If you want to be a normal Human again, you need a new character.</li>
+<li><strong>You lose your Super forms and your Legendary forms</strong> and start over with the android ones. Form Forge forms still work, see <a href="#android-custom-forms">below</a>.</li>
+</ul>
+<h3 id="human-or-android">Human or android?<a class="anchor" href="#human-or-android" aria-label="Link to this section">#</a></h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align: right;">Human</th>
+<th style="text-align: right;">Android</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Boost to STR, SKP, PWR and defence</td>
+<td style="text-align: right;">+50%</td>
+<td style="text-align: right;">+40%</td>
+</tr>
+<tr>
+<td>Extra ki regeneration</td>
+<td style="text-align: right;">+25%</td>
+<td style="text-align: right;">+50%</td>
+</tr>
+<tr>
+<td>Full boost at</td>
+<td style="text-align: right;">50% ki</td>
+<td style="text-align: right;">50% ki</td>
+</tr>
+<tr>
+<td>No boost at</td>
+<td style="text-align: right;">10% ki</td>
+<td style="text-align: right;">10% ki</td>
+</tr>
+<tr>
+<td>Hunger</td>
+<td style="text-align: right;">Normal</td>
+<td style="text-align: right;">Never goes down</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>So do androids do less damage?</strong> Yes, a little. With the same stats and an equally strong form it is 1.40 against 1.50, so about <strong>7% less</strong>. The forms change that a bit:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Android form</th>
+<th>Human form</th>
+<th style="text-align: right;">Melee damage</th>
+<th style="text-align: right;">Ki drain</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Super Android ×7.8</td>
+<td>Overdrive ×7.8</td>
+<td style="text-align: right;">7% less</td>
+<td style="text-align: right;">none vs 49</td>
+</tr>
+<tr>
+<td>Fused Android ×11.99</td>
+<td>Max Power ×13</td>
+<td style="text-align: right;">14% less</td>
+<td style="text-align: right;">20 vs 44</td>
+</tr>
+<tr>
+<td>Super Fused Android ×17.4</td>
+<td>Solaris ×17.93</td>
+<td style="text-align: right;">9% less</td>
+<td style="text-align: right;">28 vs 38</td>
+</tr>
+</tbody>
+</table></div>
+<p>What you get for it is ki. Your forms burn less and you get it back faster, so you stay above half ki for longer. A Human who drops to 30% ki is down to +25%, and then an android with ki left hits harder.</p>
+<p>The text in the game says the android boost is &quot;halved&quot;. That is the old number, it has been +40% since 4.2.</p>
+<h3 id="why-an-androids-power-looks-wrong">Why an android's power looks wrong<a class="anchor" href="#why-an-androids-power-looks-wrong" aria-label="Link to this section">#</a></h3>
+<p>The game hides an android's battle power from everyone, like the scouters in the show that can't read 17 and 18. The upgrade also puts you straight into the first android form (×1.95), so your stats really do go up at that moment. Type <code>/combat</code> for your real numbers.</p>
+<h3 id="android-custom-forms">Android custom forms<a class="anchor" href="#android-custom-forms" aria-label="Link to this section">#</a></h3>
+<p>Androids can use their Form Forge forms since 4.3. You need pack 1.3.1. They are under <strong>Extra Forms</strong> in the form wheel, and you reach Form II by powering up from Form I.</p>
 <h2 id="glind">Glind<a class="anchor" href="#glind" aria-label="Link to this section">#</a></h2>
 <p>The Glind passive increases your damage and helps you recover health, ki and stamina faster.</p>
 <h3 id="how-it-works-5">How it works<a class="anchor" href="#how-it-works-5" aria-label="Link to this section">#</a></h3>
@@ -403,7 +487,7 @@
 <li>Zenkai works like the Saiyan one. Survive at 25% health or less, then heal to full to collect it.</li>
 <li>The ki boost affects STR, SKP, PWR, and defence. It starts above 10% ki and reaches full strength at 50% ki.</li>
 <li>The low-health boost affects STR, SKP, and PWR. Attacks also cost less stamina.</li>
-<li>Choose <strong>Regeneration</strong> in the DragonMine Z radial menu to start the healing burst. You can start it when the cooldown is over, you are clear of stun, and no burst is running.</li>
+<li>Choose <strong>Regeneration</strong> in the DragonMine Z radial menu to start the healing burst. It works in any form. You can start it when the cooldown is over, you are clear of stun, and no burst is running.</li>
 </ul>
 <h3 id="the-numbers-6">The numbers<a class="anchor" href="#the-numbers-6" aria-label="Link to this section">#</a></h3>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
@@ -450,7 +534,7 @@
 </table></div>
 <p class="example"><strong>Worked example.</strong> With 200 base PWR at 50% health, the low-health boost is <code>50 × 0.3% = 15%</code>. That brings you to <strong>230 PWR</strong> before a form multiplier or ki boost.</p>
 <h3 id="good-to-know-6">Good to know<a class="anchor" href="#good-to-know-6" aria-label="Link to this section">#</a></h3>
-<p>Chat tells you when regeneration starts, what it healed, or that a hit broke it. Zenkai gives no release bonus to Bio-Androids. The Human android upgrade rule applies only to Humans.</p>
+<p>Chat tells you when regeneration starts, what it healed, or that a hit broke it. Zenkai gives no release bonus to Bio-Androids. Bio-Androids can't be upgraded by Dr. Gero, so nothing under <a href="#androids">Androids</a> applies to them.</p>
 <h2 id="what-a-stat-point-gives-each-race">What a stat point gives each race<a class="anchor" href="#what-a-stat-point-gives-each-race" aria-label="Link to this section">#</a></h2>
 <p>Your race and your class add up. The race half is below, the class half is on <a href="classes.html">Classes</a>, and <code>/combat</code> shows the result for your own character.</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
@@ -540,5 +624,5 @@
 </tbody>
 </table></div>
 <p class="example"><strong>Worked example.</strong> A Human Duelist gets 0.50 melee damage from the race and 1.05 from the class for each point in STR, so 1.55 in total before any form.</p>
-<nav class="pager" aria-label="Previous and next guide"><a rel="prev" href="commands.html"><span>Before this</span>Player commands</a><a rel="next" href="classes.html"><span>Next</span>Classes</a></nav><p class="checked">Numbers checked against the server on 16 December 2026, update 4.3.</p></main><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#saiyan">Saiyan</a></li><li><a href="#majin">Majin</a></li><li><a href="#namekian">Namekian</a></li><li><a href="#frost-demon">Frost Demon</a></li><li><a href="#human">Human</a></li><li><a href="#glind">Glind</a></li><li><a href="#bio-android">Bio-Android</a></li><li><a href="#what-a-stat-point-gives-each-race">What a stat point gives each race</a></li></ol></details></nav></div>
+<nav class="pager" aria-label="Previous and next guide"><a rel="prev" href="commands.html"><span>Before this</span>Player commands</a><a rel="next" href="forms.html"><span>Next</span>Forms</a></nav><p class="checked">Numbers checked against the server on 17 December 2026, update 4.3.1.</p></main><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#saiyan">Saiyan</a></li><li><a href="#majin">Majin</a></li><li><a href="#namekian">Namekian</a></li><li><a href="#frost-demon">Frost Demon</a></li><li><a href="#human">Human</a></li><li><a href="#androids">Androids</a></li><li><a href="#glind">Glind</a></li><li><a href="#bio-android">Bio-Android</a></li><li><a href="#what-a-stat-point-gives-each-race">What a stat point gives each race</a></li></ol></details></nav></div>
 <footer class="site-footer"><a href="https://discord.gg/ERqCTssmCy">Discord</a><a href="https://www.curseforge.com/minecraft/modpacks/dmz-chronoverse">Modpack</a><a href="https://www.patreon.com/c/Levixsis">Support the server</a></footer><script src="search-data.js" defer></script><script src="wiki.js" defer></script></body></html>
