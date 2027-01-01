@@ -23,12 +23,18 @@
 <h2>Things to do</h2>
 <a href="flashpoints.html">Flashpoints</a>
 <a href="rematches-and-the-pit.html">Rematches and the Pit</a>
+<a href="hard-modes.html">Harder fights</a>
+<a href="hell-forge.html">Hell Forge</a>
+<a href="fighter-cards.html">Fighter cards</a>
+<a href="ki-types.html">Ki types</a>
 <a href="planets.html" aria-current="page">Space and planets</a>
 <a href="season.html">Season</a>
 <a href="professions.html">Professions</a>
 <h2>Clans and Zeni</h2>
 <a href="clans.html">Clans</a>
 <a href="economy.html">Economy</a>
+<a href="things-to-buy.html">Things to buy</a>
+<a href="signal-tower.html">Signal tower</a>
 <a href="voting.html">Voting</a>
 <a href="supporters.html">Supporter tiers</a>
 <h2>Updates</h2>
@@ -50,12 +56,18 @@
 <h2>Things to do</h2>
 <a href="flashpoints.html">Flashpoints</a>
 <a href="rematches-and-the-pit.html">Rematches and the Pit</a>
+<a href="hard-modes.html">Harder fights</a>
+<a href="hell-forge.html">Hell Forge</a>
+<a href="fighter-cards.html">Fighter cards</a>
+<a href="ki-types.html">Ki types</a>
 <a href="planets.html" aria-current="page">Space and planets</a>
 <a href="season.html">Season</a>
 <a href="professions.html">Professions</a>
 <h2>Clans and Zeni</h2>
 <a href="clans.html">Clans</a>
 <a href="economy.html">Economy</a>
+<a href="things-to-buy.html">Things to buy</a>
+<a href="signal-tower.html">Signal tower</a>
 <a href="voting.html">Voting</a>
 <a href="supporters.html">Supporter tiers</a>
 <h2>Updates</h2>
@@ -243,13 +255,91 @@
 </tr>
 </tbody>
 </table></div>
-<p>Levels cost 5,000, 15,000, 40,000, 90,000 and 200,000 Zeni. Members can add their own Zeni with <code>/galaxy deposit &lt;amount&gt;</code>, up to 5,000 a day for the whole clan.</p>
+<p>Levels cost 5,000, 15,000, 40,000, 90,000 and 200,000 Zeni. Members can add their own Zeni with <code>/galaxy deposit &lt;amount&gt;</code>: up to 20,000 a day for the whole clan, 5,000 of it per member.</p>
+<h2 id="clan-wars">Clan wars<a class="anchor" href="#clan-wars" aria-label="Link to this section">#</a></h2>
+<p>Clans can fight each other for planets. A war is a points fight around a core.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>When</td>
+<td>Sundays at 18:00 UTC, with a second slot at 16:00 UTC</td>
+</tr>
+<tr>
+<td>Declaring</td>
+<td>At least 24 hours before the war. It costs 2,000 Zeni times the planet's tier</td>
+</tr>
+<tr>
+<td>Length</td>
+<td>20 minutes. The most points wins when the time is up</td>
+</tr>
+<tr>
+<td>Points</td>
+<td>1 a second for holding the core, 10 for a knock-out</td>
+</tr>
+<tr>
+<td>Senzu</td>
+<td>3 per life, 30 seconds apart</td>
+</tr>
+<tr>
+<td>Healing</td>
+<td>Gets 10% weaker every 30 seconds of fighting after the first 30, down to 20%</td>
+</tr>
+<tr>
+<td>Fusion</td>
+<td>Off</td>
+</tr>
+</tbody>
+</table></div>
+<p>A war also ends early when one side reaches this many points:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Fighters on the smaller side</th>
+<th style="text-align: right;">Points to win early</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 or 2</td>
+<td style="text-align: right;">400</td>
+</tr>
+<tr>
+<td>3 or 4</td>
+<td style="text-align: right;">500</td>
+</tr>
+<tr>
+<td>5 or more</td>
+<td style="text-align: right;">700</td>
+</tr>
+</tbody>
+</table></div>
+<p>Fighting in a war:</p>
+<ul>
+<li>A hit that would kill you is a knock-out. You sit out 10 seconds, 5 more for each knock-out after that, up to 30.</li>
+<li>Leaving the planet, logging out or falling into the void within 15 seconds of being hit gives the other side 10 points.</li>
+<li>Defence can't block everything: 30% of a hit always lands. Through defence, one hit takes at most about 5% of your health. There is no limit on a hit your defence can't hold.</li>
+<li>Your strikes and ki moves go past your own side.</li>
+<li>A Zenkai Lotus only clears bad effects. It doesn't reset your cooldowns.</li>
+<li>You can't switch characters while your war is on.</li>
+</ul>
+<h2 id="attacks-on-your-planet">Attacks on your planet<a class="anchor" href="#attacks-on-your-planet" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>Your clan is told when a planet is attacked, when you log in and by mail.</li>
+<li>If you lose a defence, the planet isn't gone right away. You can try again every 30 minutes until the time runs out.</li>
+<li>A defence starts after a 30-second countdown.</li>
+</ul>
 <h2 id="good-to-know">Good to know<a class="anchor" href="#good-to-know" aria-label="Link to this section">#</a></h2>
 <ul>
 <li>Training on your clan's planet gives more TP: 10% on tier 1, 15% on tier 2 and 25% from tier 3 up.</li>
 <li>The leader of the clan that holds the most of the galaxy is Galactic Emperor for the week.</li>
-<li>Clan wars over planets are switched off for now, so you can only lose a planet to Frieza.</li>
+<li>Another clan can take a planet from you in a <a href="#clan-wars">clan war</a>.</li>
 <li>Home planets are private and belong to <a href="supporters.html">Legend supporters</a>. They don't count toward the 2.</li>
 </ul>
-<nav class="pager" aria-label="Previous and next guide"><a rel="prev" href="rematches-and-the-pit.html"><span>Before this</span>Rematches and the Pit</a><a rel="next" href="season.html"><span>Next</span>Season</a></nav><p class="checked">Numbers checked against the server on 17 December 2026, update 4.3.1.</p></main><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#how-to-start">How to start</a></li><li><a href="#the-planets">The planets</a></li><li><a href="#keeping-a-planet">Keeping a planet</a></li><li><a href="#upgrades">Upgrades</a></li><li><a href="#good-to-know">Good to know</a></li></ol></details></nav></div>
+<nav class="pager" aria-label="Previous and next guide"><a rel="prev" href="ki-types.html"><span>Before this</span>Ki types</a><a rel="next" href="season.html"><span>Next</span>Season</a></nav><p class="checked">Numbers checked against the server on January 2, 2027, update 4.7.</p></main><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#how-to-start">How to start</a></li><li><a href="#the-planets">The planets</a></li><li><a href="#keeping-a-planet">Keeping a planet</a></li><li><a href="#upgrades">Upgrades</a></li><li><a href="#clan-wars">Clan wars</a></li><li><a href="#attacks-on-your-planet">Attacks on your planet</a></li><li><a href="#good-to-know">Good to know</a></li></ol></details></nav></div>
 <footer class="site-footer"><a href="https://discord.gg/ERqCTssmCy">Discord</a><a href="https://www.curseforge.com/minecraft/modpacks/dmz-chronoverse">Modpack</a><a href="https://www.patreon.com/c/Levixsis">Support the server</a></footer><script src="search-data.js" defer></script><script src="wiki.js" defer></script></body></html>
